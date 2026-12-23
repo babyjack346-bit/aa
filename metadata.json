@@ -1,0 +1,6 @@
+{
+  "name": "Bilu Bilu Creche, Hotel e Pet Shop",
+  "description": "Mais que uma Petshop! Creche, hotel, pet shop, playgrounds, piscina de bolinhas e natação pet no Jardim América, Goiânia/GO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
